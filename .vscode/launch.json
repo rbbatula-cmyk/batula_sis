@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "com.batula.sis.App",
+            "projectName": "com.batula-student-information-system"
+        },
+        {
+            "type": "java",
+            "name": "Run Student Information System",
+            "request": "launch",
+            "mainClass": "com.batula.sis.App",
+            "projectName": "StudentInformationSystemMVC_6e3dfb2b"
+        }
+    ]
+}
